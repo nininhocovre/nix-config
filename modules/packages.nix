@@ -70,6 +70,8 @@
       # devenv
       # devbox
       # shellify
+      dig
+      traceroute
     ];
   };
 }
