@@ -57,15 +57,6 @@
       };
       nixpkgs.config = {
         nvidia.acceptLicense = true;
-        #cudaSupport = true;
-        # allowUnfreePredicate =
-        #   pkg:
-        #   builtins.elem (lib.getName pkg) [
-        #     #"cudatoolkit"
-        #     "nvidia-persistenced"
-        #     "nvidia-settings"
-        #     "nvidia-x11"
-        #   ];
       };
       environment.systemPackages = with pkgs; [
         vdpauinfo
