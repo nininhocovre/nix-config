@@ -31,23 +31,6 @@
       ];
     };
 
-    fileSystems."/mnt/ssd" = {
-      options = [
-        "noatime"
-        "compress=zstd:3"
-        "ssd"
-        "space_cache=v2"
-      ];
-    };
-
-    fileSystems."/mnt/hdd" = {
-      options = [
-        "noatime"
-        "compress=zstd:3"
-        "space_cache=v2"
-      ];
-    };
-
     zramSwap = {
       enable = true;
       priority = 100;
