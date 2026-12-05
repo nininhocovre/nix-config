@@ -24,25 +24,26 @@
         "usbhid"
         "usb_storage"
         "sd_mod"
+        "sdhci_pci"
       ];
-      boot.initrd.kernelModules = [ "dm-snapshot" ];
+      boot.initrd.kernelModules = [ ];
       boot.kernelModules = [ "kvm-intel" ];
       boot.extraModulePackages = [ ];
 
       fileSystems."/" = {
-        device = "/dev/disk/by-uuid/1a9ff026-9472-457b-9be7-bca31a7244dd";
+        device = "/dev/disk/by-uuid/2f4f6b3b-fb0c-4dea-a5bc-f49d7b09429e";
         fsType = "btrfs";
         options = [ "subvol=root" ];
       };
 
       fileSystems."/home" = {
-        device = "/dev/disk/by-uuid/1a9ff026-9472-457b-9be7-bca31a7244dd";
+        device = "/dev/disk/by-uuid/2f4f6b3b-fb0c-4dea-a5bc-f49d7b09429e";
         fsType = "btrfs";
         options = [ "subvol=home" ];
       };
 
       fileSystems."/nix" = {
-        device = "/dev/disk/by-uuid/1a9ff026-9472-457b-9be7-bca31a7244dd";
+        device = "/dev/disk/by-uuid/2f4f6b3b-fb0c-4dea-a5bc-f49d7b09429e";
         fsType = "btrfs";
         options = [ "subvol=nix" ];
       };
@@ -54,16 +55,6 @@
           "fmask=0022"
           "dmask=0022"
         ];
-      };
-
-      fileSystems."/mnt/ssd" = {
-        device = "/dev/disk/by-uuid/c6e3a374-0452-41f9-872e-9f43033e48b2";
-        fsType = "btrfs";
-      };
-
-      fileSystems."/mnt/hdd" = {
-        device = "/dev/disk/by-uuid/6d89c699-2200-4f9b-832d-f5b77b568601";
-        fsType = "btrfs";
       };
 
       swapDevices = [ ];
