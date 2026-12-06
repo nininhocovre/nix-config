@@ -57,6 +57,11 @@
         ];
       };
 
+      fileSystems."/mnt/ssd" = {
+        device = "/dev/disk/by-uuid/19764966-a093-45c3-a837-05bebbc4b4fe";
+        fsType = "btrfs";
+      };
+
       swapDevices = [ ];
 
       nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
