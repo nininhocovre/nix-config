@@ -27,6 +27,8 @@
         mouse_hide_wait = 60;
         update_check_interval = 0;
 
+        remember_window_size = false; # don't open maximized
+
         ## Tabs
         tab_title_template = "{index}";
         active_tab_font_style = "normal";
