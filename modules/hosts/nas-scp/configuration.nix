@@ -21,6 +21,8 @@
       users
       system
 
+      docker
+
       services
       packages
       security

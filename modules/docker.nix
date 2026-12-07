@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.nas-scp = {
+  flake.modules.nixos.docker = {
     virtualisation = {
       docker = {
         enable = true;

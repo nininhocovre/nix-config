@@ -21,6 +21,8 @@
       users
       system
 
+      docker
+
       sddm
       services
       packages
