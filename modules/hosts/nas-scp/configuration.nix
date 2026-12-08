@@ -16,6 +16,8 @@
     imports = with inputs.self.modules.nixos; [
       nasScpHardware
 
+      ugreen-nas
+
       boot
       hardware
       users
