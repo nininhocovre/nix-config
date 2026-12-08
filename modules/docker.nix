@@ -23,7 +23,7 @@
               "/var/run/docker.sock:/var/run/docker.sock"
               "/home/nininho/docker/arcane:/app/data"
               "/home/nininho/docker/projects:/home/nininho/docker/projects"
-              "/home/nininho/docker/builds:/builds"
+              "arcane-builds:/builds"
             ];
             environment = {
               ARCANE_APP_URL = "http://localhost:3552";
