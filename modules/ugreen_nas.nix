@@ -7,7 +7,10 @@
       enable = true;
       kernelModule.enable = true;
       probeLeds.enable = true;
-      diskMonitor.enable = true;
+      diskMonitor = {
+        enable = true;
+        checkZpool = false;
+      };
       networkMonitor = {
         enable = true;
         interfaces = [ "enp2s0" ];
