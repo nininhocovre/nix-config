@@ -38,8 +38,6 @@
     {
       imports = with inputs.self.modules.homeManager; [
         catppuccin-light
-        hypridle
-        hyprlock
         noctalia
       ];
 
