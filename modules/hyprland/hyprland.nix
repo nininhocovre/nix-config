@@ -38,7 +38,6 @@
     {
       imports = with inputs.self.modules.homeManager; [
         catppuccin-light
-        wlogout
         hypridle
         hyprlock
         noctalia
