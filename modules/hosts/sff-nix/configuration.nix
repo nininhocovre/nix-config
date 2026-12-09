@@ -13,6 +13,9 @@
   };
 
   flake.modules.nixos.sff-nix = {
+    networking.hostName = "sff-nix";
+    local.netbird.use-ui = true;
+
     imports = with inputs.self.modules.nixos; [
       sffNixHardware
 
@@ -69,8 +72,6 @@
 
       games
     ];
-
-    networking.hostName = "sff-nix";
 
     nixpkgs.config.allowUnfree = true;
     system.stateVersion = "25.11"; # Do not change!

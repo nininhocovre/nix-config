@@ -13,6 +13,8 @@
   };
 
   flake.modules.nixos.nas-scp = {
+    networking.hostName = "nas-scp";
+
     imports = with inputs.self.modules.nixos; [
       nasScpHardware
 
@@ -52,8 +54,6 @@
       fastfetch
       btop
     ];
-
-    networking.hostName = "nas-scp";
 
     nixpkgs.config.allowUnfree = true;
     system.stateVersion = "25.11"; # Do not change!

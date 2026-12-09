@@ -13,6 +13,8 @@
   };
 
   flake.modules.nixos.nas-cps = {
+    networking.hostName = "nas-cps";
+
     imports = with inputs.self.modules.nixos; [
       nasCpsHardware
 
@@ -52,8 +54,6 @@
       fastfetch
       btop
     ];
-
-    networking.hostName = "nas-cps";
 
     nixpkgs.config.allowUnfree = true;
     system.stateVersion = "25.11"; # Do not change!
