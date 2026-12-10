@@ -26,7 +26,6 @@
 
       docker
 
-      sddm
       services
       packages
       security
@@ -49,6 +48,7 @@
       nvidia
 
       hyprland
+      sddm
 
       kitty
       nixvim # investigate too big
