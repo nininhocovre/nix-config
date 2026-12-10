@@ -57,14 +57,8 @@
       tmux
       direnv
       lazygit
-      cava
       fastfetch
       btop
-
-      discord
-      spotify
-      # youtube-music
-      mpv
 
       cpuScaler
 
