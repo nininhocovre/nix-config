@@ -60,8 +60,6 @@
       fastfetch
       btop
 
-      cpuScaler
-
       thunar
 
       games
