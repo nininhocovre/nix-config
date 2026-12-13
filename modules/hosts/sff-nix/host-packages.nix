@@ -23,6 +23,6 @@
       stremio-linux-shell
     ];
 
-    # programs.coolercontrol.enable = true; # need to configure fan curve
+    programs.coolercontrol.enable = true;
   };
 }
