@@ -10,6 +10,7 @@
     };
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
+    ncro.url = "github:manic-systems/ncro";
     nixvim.url = "github:nix-community/nixvim";
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";

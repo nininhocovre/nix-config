@@ -3,11 +3,6 @@
   flake.modules.nixos.hyprland = { pkgs, ... }: {
     home-manager.sharedModules = [ inputs.self.modules.homeManager.hyprland ];
 
-    nix.settings = {
-      substituters = [ "https://hyprland.cachix.org" ];
-      trusted-public-keys = [ "hyprland.cachix.org-1:a7pgxzMz7+chwVL3/pzj6jIBMioiJM7ypFP8PwtkuGc=" ];
-    };
-
     systemd.user.services.hyprpolkitagent = {
       description = "Hyprpolkitagent - Polkit authentication agent";
       wantedBy = [ "graphical-session.target" ];
