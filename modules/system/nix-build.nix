@@ -9,7 +9,6 @@
       imports = [ inputs.ncro.nixosModules.ncro ];
 
       nix = {
-        # Nix Package Manager Settings
         settings = {
           download-buffer-size = 200000000;
           #auto-optimise-store = true; # May make rebuilds longer but less size
@@ -30,6 +29,10 @@
         port = 8081;
         # openFirewall = true;
         settings = {
+          fallback_cache = {
+            url = "https://cache.nixos.org";
+            public_key = "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY=";
+          };
           upstreams = [
             {
               url = "https://cache.nixos.org";

@@ -10,20 +10,6 @@
       nvidiaDriverChannel = config.boot.kernelPackages.nvidiaPackages.stable; # stable, latest, beta, etc.
     in
     {
-      environment.sessionVariables = lib.optionalAttrs config.programs.hyprland.enable {
-        GBM_BACKEND = "nvidia-drm";
-        WLR_NO_HARDWARE_CURSORS = "1";
-        LIBVA_DRIVER_NAME = "nvidia";
-        __GLX_VENDOR_LIBRARY_NAME = "nvidia";
-        # MOZ_DISABLE_RDD_SANDBOX = 1; # Potential security risk
-
-        __GL_GSYNC_ALLOWED = "1"; # GSync
-        __GL_VRR_ALLOWED = "1"; # VRR
-        __GL_MaxFramesAllowed = "1"; # Reduces input lag
-
-        NVD_BACKEND = "direct";
-        NVD_LOG = "1";
-      };
 
       # Load nvidia driver for Xorg and Wayland
       services.xserver.videoDrivers = [ "nvidia" ]; # or "nvidiaLegacy470", etc.

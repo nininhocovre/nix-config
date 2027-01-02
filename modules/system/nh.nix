@@ -10,10 +10,5 @@
         };
         flake = "/home/nininho/nix-config";
       };
-
-      # environment.systemPackages = with pkgs; [
-      #   nix-output-monitor
-      #   nvd
-      # ];
     };
 }

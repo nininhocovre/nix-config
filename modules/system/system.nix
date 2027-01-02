@@ -11,11 +11,9 @@
       vars = config.hostVariables;
     in
     {
-      # imports = [ inputs.nix-index-database.nixosModules.nix-index ];
       imports = [ inputs.self.modules.nixos.nix-build ];
 
       programs = {
-        # nix-index-database.comma.enable = true;
         gnupg.agent = {
           enable = true;
           enableSSHSupport = true;

@@ -18,6 +18,20 @@
     };
     services.displayManager.defaultSession = "hyprland";
 
+    environment.sessionVariables = {
+      GBM_BACKEND = "nvidia-drm";
+      WLR_NO_HARDWARE_CURSORS = "1";
+      LIBVA_DRIVER_NAME = "nvidia";
+      __GLX_VENDOR_LIBRARY_NAME = "nvidia";
+
+      __GL_GSYNC_ALLOWED = "1"; # GSync
+      __GL_VRR_ALLOWED = "1"; # VRR
+      __GL_MaxFramesAllowed = "1"; # Reduces input lag
+
+      NVD_BACKEND = "direct";
+      NVD_LOG = "1";
+    };
+
     programs.hyprland = {
       enable = true;
     };

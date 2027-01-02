@@ -11,10 +11,6 @@
         vaapiIntel = pkgs.vaapiIntel.override { enableHybridCodec = true; };
       };
 
-      environment.sessionVariables = lib.optionalAttrs config.programs.hyprland.enable {
-        LIBVA_DRIVER_NAME = "iHD";
-      };
-
       boot.kernelParams = [
         "intel_pstate=active"
         "i915.enable_guc=2" # Enable GuC/HuC firmware loading
@@ -42,6 +38,5 @@
 
       # Thermal and Noise Management
       services.thermald.enable = true;
-      # services.throttled.enable = true; # throwing errors
     };
 }
